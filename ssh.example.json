@@ -1,0 +1,34 @@
+{
+  "servers": [
+    {
+      "name": "production",
+      "host": "192.168.1.100",
+      "username": "deploy",
+      "port": 22,
+      "remoteFolder": "/var/www/app",
+      "environment": "Ubuntu 22.04, Node.js 18, Docker 24",
+      "description": "Production web server"
+    },
+    {
+      "name": "staging",
+      "host": "192.168.1.101",
+      "username": "admin",
+      "keyFile": "~/.ssh/id_rsa",
+      "port": 22,
+      "remoteFolder": "/home/admin/app",
+      "environment": "Ubuntu 22.04, Python 3.10",
+      "description": "Staging environment server"
+    },
+    {
+      "name": "dev-vm",
+      "host": "localhost",
+      "username": "developer",
+      "password": "dev123",
+      "port": 2222,
+      "remoteFolder": "/home/developer/projects",
+      "environment": "macOS 14, Node.js 20",
+      "description": "Local development VM"
+    }
+  ],
+  "activeConnection": null
+}
